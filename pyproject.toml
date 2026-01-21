@@ -20,4 +20,11 @@ Issues = "https://github.com/beamline/pybeamline-real-sources/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["pybeamline*"]
+include = ["pybeamline_real_source*"]
+
+[project.optional-dependencies]
+dev = [
+    "build",
+    "pip-tools",
+    "twine",
+]
